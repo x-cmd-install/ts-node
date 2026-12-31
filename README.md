@@ -31,8 +31,8 @@ Overall score: **4.6 / 10**
 Lowest-scoring checks:
 
 - **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (1/10) — Found 5/30 approved changesets -- score normalized to 1
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,116 · **Forks**: 548 · **Open issues**: 1,295 · **Contributors**: 114
+- **Stars**: 13,115 · **Forks**: 548 · **Open issues**: 1,295 · **Contributors**: 114
 
 ## Totals (cumulative)
 
@@ -57,25 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 6 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 6 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 0 | 0 | 6 | 1 | 1 | 0 |
-| 360d | 2026-01-04 | 0 | 0 | 8 | 2 | 3 | 0 |
-| last720d | 2025-01-09 | 0 | 0 | 11 | 5 | 13 | 0 |
-
-## Distribution status
-
-Reported by **35** distros on [repology.org](https://repology.org/project/ts-node). **5** are ✅ on the latest upstream release, **30** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `10.9.2+~cs156.6.69` | ⚠️ outdated |
-| Debian 14 | `10.9.2+~cs156.6.69` | ⚠️ outdated |
-| Debian 13 | `10.9.2+~cs64.13.20` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `10.9.2+~cs64.13.20` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `10.9.2+~cs64.13.14` | ⚠️ outdated |
-| Arch | `10.9.2` | ✅ latest |
+| 30d | 2026-12-01 | 0 | 0 | 5 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 6 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 6 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 0 | 0 | 6 | 1 | 1 | 0 |
+| 360d | 2026-01-05 | 0 | 0 | 8 | 2 | 3 | 0 |
+| last720d | 2025-01-10 | 0 | 0 | 11 | 5 | 13 | 0 |
 
 ## Improve this data
 
@@ -86,4 +73,4 @@ Install metadata for ts-node lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:03:47Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:05:51Z._
